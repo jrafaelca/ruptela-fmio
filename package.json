@@ -1,0 +1,36 @@
+{
+  "name": "@jrafaelca/ruptela-fmio",
+  "version": "0.1.0",
+  "description": "CLI to extract IO parameters from Ruptela's FMIO_List.xlsx.",
+  "keywords": [
+    "ruptela",
+    "fmio",
+    "io parameters",
+    "excel",
+    "xlsx",
+    "data extraction"
+  ],
+  "license": "GPL-3.0-or-later",
+  "author": "Jose Carrizales <jrafaelca@gmail.com>",
+  "repository": "https://github.com/jrafaelca/ruptela-fmio.git",
+  "type": "module",
+  "bin": {
+    "ruptela-fmio": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "format": "pnpm exec biome format --write",
+    "lint": "pnpm exec biome lint --write",
+    "check": "pnpm exec biome check --write"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.4"
+  }
+}
